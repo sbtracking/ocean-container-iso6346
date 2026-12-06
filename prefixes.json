@@ -1,0 +1,20 @@
+{
+  "carriers": {
+    "MSC": ["MSCU", "MEDU", "MSMU"],
+    "Maersk": ["MSKU", "MRKU", "MAEU"],
+    "CMA CGM": ["CMAU", "CGMU", "ECMU"],
+    "COSCO": ["COSU", "CBHU", "CSNU"],
+    "Hapag-Lloyd": ["HLXU", "HLCU", "HLBU"],
+    "ONE": ["ONEU", "NYKU", "KKFU"],
+    "Evergreen": ["EGHU", "EISU", "EMCU"],
+    "HMM": ["HDMU"],
+    "OOCL": ["OOLU"],
+    "ZIM": ["ZIMU"]
+  },
+  "lessors": {
+    "Textainer": ["TCKU", "TGHU", "TCLU", "TEMU"],
+    "Triton": ["TRHU", "TTNU", "TRLU", "TLLU"],
+    "CAI": ["CAIU", "CAXU"],
+    "Florens": ["FBIU", "FCIU", "FSCU"]
+  }
+}

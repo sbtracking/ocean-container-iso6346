@@ -1,0 +1,11 @@
+{
+  "name": "ocean-container-iso6346",
+  "version": "1.0.0",
+  "description": "Zero-dependency ISO 6346 ocean container number validator (JS/TS) + BIC carrier & leasing prefix reference table.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "homepage": "https://www.linestracking.com",
+  "license": "MIT",
+  "keywords": ["iso-6346", "container-tracking", "shipping", "ocean-freight", "logistics", "bic-code"]
+}
